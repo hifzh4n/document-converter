@@ -38,11 +38,11 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-  manifest: '/manifest.json',
+  manifest: '/document-converter/manifest.json',
   icons: {
-    icon: '/logo.svg',
-    shortcut: '/logo.svg',
-    apple: '/logo.svg',
+    icon: '/document-converter/logo.svg',
+    shortcut: '/document-converter/logo.svg',
+    apple: '/document-converter/logo.svg',
   }
 };
 
@@ -54,7 +54,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body
         className={`${poppins.variable} font-sans antialiased bg-white dark:bg-black text-gray-900 dark:text-gray-100 selection:bg-blue-500 selection:text-white`}
